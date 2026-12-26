@@ -11,7 +11,7 @@ A complete, original open-world game that plays offline in a desktop browser fro
 One HTML file, all art drawn in code on canvas, sounds synthesized with WebAudio — no external
 assets, no network requests, no build step.
 
-![Cover](screenshots/1-vale-route.jpg)
+![Cover](screenshots/shot-a.jpg)
 
 ## Play
 
